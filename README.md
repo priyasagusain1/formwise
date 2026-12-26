@@ -26,6 +26,10 @@ Students often struggle to identify eligibility criteria, deadlines, and require
 
 Currently in the initial setup and development phase.
 
+## Setup — coming soon
+
+Detailed installation and configuration instructions will be added as development progresses.
+
 ## Run Locally
 
 ```bash
@@ -33,7 +37,7 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:3000 in your browser.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ## Repository
 
